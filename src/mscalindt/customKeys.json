@@ -14,5 +14,9 @@
   "key_close": {
     "modifiers": "alt",
     "key": "Q"
+  },
+  "key_selectLastTab": {
+    "modifiers": "accel",
+    "keycode": "VK_TAB"
   }
 }

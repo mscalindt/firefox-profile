@@ -9,6 +9,7 @@ user_pref("browser.aboutwelcome.enabled", false);
 user_pref("browser.cache.disk.enable", false);
 user_pref("browser.cache.memory.enable", false);
 user_pref("browser.contentblocking.category", "strict");
+user_pref("browser.ctrlTab.sortByRecentlyUsed", true);
 user_pref("browser.display.document_color_use", 0);
 user_pref("browser.display.use_document_fonts", 0);
 user_pref("browser.download.dir", "/tmp");
