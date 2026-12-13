@@ -42,3 +42,46 @@
   --border-radius-xlarge: 0 !important;
   --border-radius-circle: 0 !important;
 }
+
+/* Tabs/Navbar/Bar color */
+#navigator-toolbox,
+#nav-bar,
+#TabsToolbar,
+#PersonalToolbar,
+#titlebar {
+    background: #131215 !important;
+}
+
+/* Active tab border color */
+#TabsToolbar .tabbrowser-tab[selected] .tab-background {
+    border-color: #287D96 !important;
+}
+
+/* Remove address bar focused border/color */
+.urlbar {
+    --urlbar-input-container-border-width-open: 0px !important;
+}
+
+/* Tabs size */
+#tabbrowser-tabs,
+#tabbrowser-tabs > .tabbrowser-arrowscrollbox,
+#tabbrowser-tabs .tabbrowser-tab,
+.tab-stack,
+.tab-content,
+#TabsToolbar {
+    min-height: 32px !important;
+    max-height: 32px !important;
+    height: 32px !important;
+}
+
+#nav-bar {
+    min-height: 21px !important;
+    height: 21px !important;
+    padding-block: 0 !important;
+}
+
+/* Address bar size */
+#urlbar {
+    min-height: 21px !important;
+    height: 21px !important;
+}
