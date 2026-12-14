@@ -577,6 +577,16 @@ printf "%s" \
     min-height: 21px !important;
     height: 21px !important;
 }
+
+/* Remove clock icon from website icons in Firefox Suggest */
+.urlbarView-row[type*="history"] {
+    & .urlbarView-favicon {
+        mask-image: none !important;
+    }
+    & .urlbarView-type-icon {
+        display: none !important;
+    }
+}
 ' > "$1"/chrome/userChrome.css
 printf "%s" \
 '{
