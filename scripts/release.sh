@@ -1,11 +1,16 @@
-# Create a new profile using any Firefox instance and run this script on it:
-# -> just create the profile
-# -> run the script on the profile first (make PROFILE_DIR=<path> rel)
-# -> run the profile
-# -> exit the profile by clearing all its data using the Firefox instance
+# src/ creation process:
+# -> create a new profile (make NAME=<profile_name> new)
+# -> run release.sh on the profile first (make PROFILE_DIR=<path> rel)
+# -> run the profile (make NAME=<profile_name> run)
+# -> exit the profile
+# -> run release.sh on the profile again (make PROFILE_DIR=<path> rel)
 # -> copy the profile to src/ (make PROFILE_DIR=<path> copy)
-# -> run the script (`make`)
-# -> src/ is now the new release! try it (make PROFILE_DIR=<path> replace)
+# -> src/ is now the new release!
+#
+# optional goodies/convenience:
+# -> try the current src/ over a profile (make PROFILE_DIR=<path> replace)
+# -> re-run release.sh on the copied profile (src/) if needed (`make`)
+# -> delete a stale/old profile if needed (make NAME=<profile_name> del)
 #
 # CONTROVERSIAL CONFIGURATION:
 #

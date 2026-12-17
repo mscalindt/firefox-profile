@@ -1,4 +1,4 @@
-.PHONY: copy rel rel_tag replace srcs
+.PHONY: copy del new rel rel_tag replace run srcs
 
 PROFILE_DIR = ./src/mscalindt/
 SRC_DIR = ./src/mscalindt/
@@ -16,6 +16,14 @@ copy:
 	rm -rf "$(SRC_DIR)"
 	cp -a "$(PROFILE_DIR)" "$(SRC_DIR)"
 
+del:
+	@test -n "$(NAME)" || { printf "%s\n" 'NAME is empty.'; exit 2; }
+	sh ./scripts/del.sh "$(NAME)"
+
+new:
+	@test -n "$(NAME)" || { printf "%s\n" 'NAME is empty.'; exit 2; }
+	firefox -CreateProfile "$(NAME) $$HOME/.mozilla/firefox/$(NAME)"
+
 rel_tag:
 	@test -n "$(NAME)" || { printf "%s\n" 'NAME is empty.'; exit 2; }
 	git tag -m "$(NAME)" -s "$(NAME)" HEAD
@@ -29,6 +37,10 @@ replace:
 	{ printf "%s\n" 'Specify PROFILE_DIR to replace with ours.'; exit 2; }
 	rm -rf "$(PROFILE_DIR)"
 	cp -a "$(SRC_DIR)" "$(PROFILE_DIR)"
+
+run:
+	@test -n "$(NAME)" || { printf "%s\n" 'NAME is empty.'; exit 2; }
+	firefox -no-remote -P "$(NAME)"
 
 srcs:
 	sh ./scripts/srcs.sh
