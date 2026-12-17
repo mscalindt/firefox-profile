@@ -32,6 +32,8 @@
 
 set -e
 
+[ "$1" ] || { printf "%s\n" '$1/PROFILE_DIR is empty.'; exit 2; }
+
 PREFS="$1"/prefs.js
 
 # This only cleans prefs.js; no configuration modification is expected.
