@@ -201,6 +201,7 @@ CLEANED_PREFS=$(
             'user_pref("app.update.lastUpdateTime.addon-background-update-timer"'* | \
             'user_pref("app.update.lastUpdateTime.browser-cleanup-thumbnails"'* | \
             'user_pref("app.update.lastUpdateTime.glean-addons-daily"'* | \
+            'user_pref("app.update.lastUpdateTime.legacy-heartbeat"'* | \
             'user_pref("app.update.lastUpdateTime.recipe-client-addon-run"'* | \
             'user_pref("app.update.lastUpdateTime.region-update-timer"'* | \
             'user_pref("app.update.lastUpdateTime.rs-experiment-loader-timer"'* | \
@@ -410,6 +411,7 @@ CLEANED_PREFS=$(
             'user_pref("storage.vacuum.last.content-prefs.sqlite"'* | \
             'user_pref("storage.vacuum.last.index"'* | \
             'user_pref("storage.vacuum.last.places.sqlite"'* | \
+            'user_pref("toolkit.profiles.machineID"'* | \
             'user_pref("toolkit.profiles.storeID"'* | \
             'user_pref("toolkit.startup.last_success"'* | \
             'user_pref("toolkit.telemetry.cachedClientID"'* | \

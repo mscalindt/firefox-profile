@@ -1,4 +1,4 @@
-.PHONY: copy del new rel rel_tag replace run srcs
+.PHONY: copy del new rel rel_commit rel_tag replace run srcs
 
 PROFILE_DIR = ./src/mscalindt/
 SRC_DIR = ./src/mscalindt/
@@ -23,6 +23,10 @@ del:
 new:
 	@test -n "$(NAME)" || { printf "%s\n" 'NAME is empty.'; exit 2; }
 	firefox -CreateProfile "$(NAME) $$HOME/.mozilla/firefox/$(NAME)"
+
+rel_commit:
+	@test -n "$(PREV_COMMIT)" || { echo 'PREV_COMMIT is empty'; exit 2; }
+	sh ./scripts/rel_commit.sh "$(PREV_COMMIT)"
 
 rel_tag:
 	@test -n "$(NAME)" || { printf "%s\n" 'NAME is empty.'; exit 2; }
