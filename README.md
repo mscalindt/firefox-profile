@@ -21,6 +21,7 @@ to general usage, safe to remove/adjust:
 - browser.display.document_color_use
 - browser.display.use_document_fonts
 - browser.download.dir
+- browser.newtabpage.activity-stream.widgets.enabled
 - browser.sessionstore.max_tabs_undo
 - browser.tabs.groups.enabled
 - browser.nova.enabled
