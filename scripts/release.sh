@@ -112,6 +112,7 @@ CLEANED_PREFS=$(
             'user_pref("browser.toolbars.bookmarks.visibility", "never");' | \
             'user_pref("browser.uidensity", 1);' | \
             'user_pref("browser.urlbar.showSearchSuggestionsFirst", false);' | \
+            'user_pref("browser.urlbar.showSearchTerms.enabled", false);' | \
             'user_pref("browser.urlbar.speculativeConnect.enabled", false);' | \
             'user_pref("browser.urlbar.suggest.engines", false);' | \
             'user_pref("browser.urlbar.suggest.openpage", false);' | \
@@ -690,6 +691,7 @@ user_pref("browser.theme.toolbar-theme", 0);
 user_pref("browser.toolbars.bookmarks.visibility", "never");
 user_pref("browser.uidensity", 1);
 user_pref("browser.urlbar.showSearchSuggestionsFirst", false);
+user_pref("browser.urlbar.showSearchTerms.enabled", false);
 user_pref("browser.urlbar.speculativeConnect.enabled", false);
 user_pref("browser.urlbar.suggest.engines", false);
 user_pref("browser.urlbar.suggest.openpage", false);
