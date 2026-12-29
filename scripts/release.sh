@@ -82,6 +82,7 @@ CLEANED_PREFS=$(
             'user_pref("browser.newtabpage.activity-stream.showSponsoredTopSites", false);' | \
             'user_pref("browser.newtabpage.activity-stream.system.showWeatherOptIn", false);' | \
             'user_pref("browser.newtabpage.activity-stream.telemetry", false);' | \
+            'user_pref("browser.newtabpage.activity-stream.widgets.enabled", false);' | \
             'user_pref("browser.nova.enabled", false);' | \
             'user_pref("browser.places.speculativeConnect.enabled", false);' | \
             'user_pref("browser.preferences.experimental.hidden", false);' | \
@@ -659,6 +660,7 @@ user_pref("browser.newtabpage.activity-stream.showSponsoredCheckboxes", false);
 user_pref("browser.newtabpage.activity-stream.showSponsoredTopSites", false);
 user_pref("browser.newtabpage.activity-stream.system.showWeatherOptIn", false);
 user_pref("browser.newtabpage.activity-stream.telemetry", false);
+user_pref("browser.newtabpage.activity-stream.widgets.enabled", false);
 user_pref("browser.nova.enabled", false);
 user_pref("browser.places.speculativeConnect.enabled", false);
 user_pref("browser.preferences.experimental.hidden", false);
