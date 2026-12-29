@@ -72,6 +72,7 @@ user_pref("browser.urlbar.suggest.engines", false);
 user_pref("browser.urlbar.suggest.openpage", false);
 user_pref("browser.urlbar.suggest.quickactions", false);
 user_pref("browser.urlbar.suggest.recentsearches", false);
+user_pref("browser.urlbar.trustPanel.breachAlerts", false);
 user_pref("browser.warnOnQuitShortcut", false);
 user_pref("datareporting.healthreport.uploadEnabled", false);
 user_pref("datareporting.policy.dataSubmissionEnabled", false);
