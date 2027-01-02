@@ -598,6 +598,11 @@ printf "%s" \
         display: none !important;
     }
 }
+
+/* Remove the "drag space" (empty space) in left of tabs */
+.titlebar-spacer[type="pre-tabs"] {
+    display: none !important;
+}
 ' > "$1"/chrome/userChrome.css
 printf "%s" \
 '{

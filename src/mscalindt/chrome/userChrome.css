@@ -95,3 +95,8 @@
         display: none !important;
     }
 }
+
+/* Remove the "drag space" (empty space) in left of tabs */
+.titlebar-spacer[type="pre-tabs"] {
+    display: none !important;
+}
