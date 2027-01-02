@@ -603,6 +603,18 @@ printf "%s" \
 .titlebar-spacer[type="pre-tabs"] {
     display: none !important;
 }
+
+/* Remove vertical offset when dragging tabs */
+#navigator-toolbox[movingtab] > #titlebar > #TabsToolbar {
+    padding-bottom: unset !important;
+}
+#navigator-toolbox[movingtab] #tabbrowser-tabs {
+    padding-bottom: unset !important;
+    margin-bottom: unset !important;
+}
+#navigator-toolbox[movingtab] > #nav-bar {
+    margin-top: unset !important;
+}
 ' > "$1"/chrome/userChrome.css
 printf "%s" \
 '{
