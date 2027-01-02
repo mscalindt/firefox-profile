@@ -1,9 +1,9 @@
-![raw_profile_look_before_suggested_config](docs/20261229/look/01.png)
+![profile_look_after_suggested_config](docs/20270102/look_after_conf/01.png)
 
 ```
-20261229 162.0
+20270102 162.0
 
-- docs/20261229/conf (suggested configuration to make after installation)
+- docs/20270102/conf (suggested configuration to make after installation)
 - scripts/release.sh (source used to build the profile)
   -> chrome/userChrome.css
   -> customKeys.json

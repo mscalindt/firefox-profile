@@ -15,6 +15,7 @@ copy:
 	{ printf "%s\n" 'Specify PROFILE_DIR to replace SRC_DIR.'; exit 2; }
 	rm -rf "$(SRC_DIR)"
 	cp -a "$(PROFILE_DIR)" "$(SRC_DIR)"
+	@printf "\n%s\n" 'Modify profiles.ini in the src directory manually.'
 
 del:
 	@test -n "$(NAME)" || { printf "%s\n" 'NAME is empty.'; exit 2; }
